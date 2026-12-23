@@ -12,8 +12,14 @@ window.yearInRotation = {
       artist: "underscores",
       link: "https://open.spotify.com/track/2fIv98BZ6NdkeYLZAvNzP7?si=c96d63b8555d4b06",
       note: ["Tell Me (U Want It) is a masterclass in experimental pop production and songwriting, cramming more ideas into a three and a half minute song than most artists have in a whole album. The spiky, catchy hook, the undulating bridge, and the breathless outro could all be songs unto themselves, and combined they are a powerhouse that truly excites me for the future of pop music."]
+    },
+    {
+      title: "Alignment, Orbits",
+      artist: "Caterina Barbieri & Bendik Giske",
+      link: "https://open.spotify.com/track/58W1IX7zB0kPLhPy6iyzLn?si=37282dec22844f1f",
+      note: ["Coming from my favorite album (or EP) of the year, Alignment, Orbits is a sonic journey that is both familiarly repetitious and constantly morphing, changing, and surprising. Caterina Barbieri's synth programming blends perfectly with Bendik Giske's saxophone, making for a truly entrancing experience."]
     }
-    // Add the remaining nine songs here, in rank order.
+    // Add the remaining eight songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
