@@ -49,7 +49,7 @@
     const id = playlistMatch[1];
     const frame = element("iframe");
     frame.src = `https://open.spotify.com/embed/playlist/${id}?utm_source=generator`;
-    frame.title = "Spotify playlist of Drew Dale's 2026 favorites";
+    frame.title = "My Top 26 Favorite Songs of 2026 on Spotify";
     frame.loading = "lazy";
     frame.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
     frame.height = "352";
