@@ -66,14 +66,14 @@
     const copy = element("div", "song-copy");
     copy.append(element("h3", "", song.title || "Untitled song"));
     copy.append(element("p", "song-artist", song.artist || ""));
-    paragraphs(copy, song.note);
-    card.append(copy);
     const url = safeExternal(song.link);
     if (url) {
-      const link = element("a", "song-link", "Listen ↗");
+      const link = element("a", "song-link", "Listen on Spotify ↗");
       link.href = url; link.target = "_blank"; link.rel = "noopener noreferrer";
-      card.append(link);
+      copy.append(link);
     }
+    paragraphs(copy, song.note);
+    card.append(copy);
     $("song-list").append(card);
   });
   count("song-count", songs);
