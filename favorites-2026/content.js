@@ -12,8 +12,17 @@ window.yearInRotation = {
       imageAlt: "Official NAZA poster with small chalk-like figures on a black background and the film title in white",
       imageCredit: "Official NAZA poster via naza.movie (© 2026, all rights reserved)",
       note: ["This documentary was one of several extremely necessary accounts of the Palestinian genocide and Israel's tactics. A must watch to understand the future of governmental surveillance and violence"]
+    },
+    {
+      title: "Club Kid",
+      director: "Jordan Firstman",
+      year: "2026",
+      image: "https://a24films.com/_next/image?q=75&url=https%3A%2F%2Fapi-asset-production.s3.amazonaws.com%2Fmedia%2Fimages%2Ftheatrical_poster_Club_Kid.jpg&w=3840",
+      imageAlt: "Official Club Kid poster showing a parent and child amid colorful club lights",
+      imageCredit: "Official theatrical poster via A24 (© 2026 A24 Films LLC, all rights reserved)",
+      note: ["A sweet look at queer parenthood set in a (for me) extremely relatable environment. It follows a lot of typical father-child parent beats, but the twist is unique and well-executed."]
     }
-    // Add the remaining two films here, in rank order.
+    // Add the remaining film here, in rank order.
   ],
   songs: [
     {
