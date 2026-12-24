@@ -95,6 +95,14 @@ window.yearInRotation = {
     }
   ],
   books: [
-    // { title: "", author: "", year: "", note: ["Optional note."] }
+    {
+      title: "A Hymn to Life",
+      author: "Gisèle Pelicot",
+      year: "2026",
+      image: "images/a-hymn-to-life-cover.png",
+      imageAlt: "Cover of A Hymn to Life showing Gisèle Pelicot seated against a gray background",
+      imageCredit: "Penguin Press / Penguin Random House",
+      note: ["This book, while the only book I read published this year, is a power tale of survival and a call to examine ourselves and our society to create connections with less violence and pain."]
+    }
   ]
 };

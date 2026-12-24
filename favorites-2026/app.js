@@ -81,11 +81,24 @@
 
   const books = Array.isArray(data.books) ? data.books : [];
   books.forEach((book, index) => {
-    const card = element("article", "book-card");
-    card.append(element("span", "book-number", String(index + 1).padStart(2, "0")));
-    card.append(element("h3", "", book.title || "Untitled book"));
-    card.append(element("p", "book-author", [book.author, book.year].filter(Boolean).join(" / ")));
-    paragraphs(card, book.note);
+    const card = element("article", book.image ? "book-card" : "book-card book-card-text");
+    if (book.image) {
+      const cover = element("div", "book-cover");
+      const img = element("img");
+      img.src = book.image;
+      img.alt = book.imageAlt || "Cover of " + (book.title || "book");
+      img.loading = "lazy";
+      img.decoding = "async";
+      cover.append(img);
+      card.append(cover);
+    }
+    const copy = element("div", "book-copy");
+    copy.append(element("span", "book-number", String(index + 1).padStart(2, "0")));
+    copy.append(element("h3", "", book.title || "Untitled book"));
+    copy.append(element("p", "book-author", [book.author, book.year].filter(Boolean).join(" / ")));
+    paragraphs(copy, book.note);
+    if (book.imageCredit) copy.append(element("p", "book-image-credit", "Cover: " + book.imageCredit));
+    card.append(copy);
     $("book-list").append(card);
   });
   count("book-count", books);
