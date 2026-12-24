@@ -54,8 +54,14 @@ window.yearInRotation = {
       artist: "slayr, SoFaygo",
       link: "https://open.spotify.com/track/2XlaX5NF4ux2QgADVeYfU5?si=85639eccbe3c44ec",
       note: ["At least this is technically pop-rap. It's nothing extremely new production-wise, but the vocal melodies are really nice."]
+    },
+    {
+      title: "Your Love is a Power (Slow Mix) - Mixed",
+      artist: "Lewis James, DanDansK, Fracture",
+      link: "https://open.spotify.com/track/6rD300k4zL00QKP3kz9bO9?si=a223f17197814366",
+      note: ["Kinda a curveball, the slowed mix of this DnB song is extremely meditative. It's almost anti-catchy, but wraps around to being very replayable just by the sonic texture alone."]
     }
-    // Add the remaining two songs here, in rank order.
+    // Add the remaining song here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
