@@ -48,8 +48,14 @@ window.yearInRotation = {
       artist: "Tinashe",
       link: "https://open.spotify.com/track/0x8cODaGoDQk7pPFxWbGq2?si=462db7f2a2dc455d",
       note: ["Ok last pop song I promise. But yes, as everyone is saying this year, Tinashe totally reinvented her sound while bringing, you guessed it, even more innovation to her music. The Jersey bed creaks kinda crack me up too."]
+    },
+    {
+      title: "Try and Fail (feat. SoFaygo)",
+      artist: "slayr, SoFaygo",
+      link: "https://open.spotify.com/track/2XlaX5NF4ux2QgADVeYfU5?si=85639eccbe3c44ec",
+      note: ["At least this is technically pop-rap. It's nothing extremely new production-wise, but the vocal melodies are really nice."]
     }
-    // Add the remaining three songs here, in rank order.
+    // Add the remaining two songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
