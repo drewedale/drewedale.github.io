@@ -8,7 +8,7 @@ window.yearInRotation = {
       title: "NAZA",
       director: "Yuval Abraham & Rachel Szor",
       year: "2026",
-      image: "https://naza.movie/img/058aa162293244b5.png",
+      image: "images/naza-poster.jpg",
       imageAlt: "Official NAZA poster with small chalk-like figures on a black background and the film title in white",
       imageCredit: "Official NAZA poster via naza.movie (© 2026, all rights reserved)",
       note: ["This documentary was one of several extremely necessary accounts of the Palestinian genocide and Israel's tactics. A must watch to understand the future of governmental surveillance and violence"]
@@ -26,7 +26,7 @@ window.yearInRotation = {
       title: "You Can See Everything",
       director: "Nathan Fielder & Lance Oppenheim",
       year: "2026",
-      image: "https://vvsfilms.com/wp-content/uploads/2026/09/vvs-you-can-see-everything-2025x3000-ca-payoff-v41.jpg",
+      image: "images/you-can-see-everything-poster.jpg",
       imageAlt: "Official You Can See Everything poster featuring a close-up eye and face with the title in white",
       imageCredit: "Official distributor poster via VVS Films (© 2026 VVS Films, all rights reserved)",
       note: ["A masterclass in meta-narrative, this 'documentary' is changing the genre completely. Both funny and entertainingly dramatic, it definitely deserves all the praise and hype."]
