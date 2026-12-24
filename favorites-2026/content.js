@@ -4,7 +4,16 @@ window.yearInRotation = {
   playlistUrl: "https://open.spotify.com/playlist/0pVMZLP1d4OinHpSsczJlg?si=af5842372910455c",
   playlistNote: "",
   films: [
-    // { title: "", director: "", year: "", image: "images/poster.webp", imageAlt: "", imageCredit: "", note: ["Paragraph one.", "Paragraph two."] }
+    {
+      title: "NAZA",
+      director: "Yuval Abraham & Rachel Szor",
+      year: "2026",
+      image: "https://naza.movie/img/058aa162293244b5.png",
+      imageAlt: "Official NAZA poster with small chalk-like figures on a black background and the film title in white",
+      imageCredit: "Official NAZA poster via naza.movie (© 2026, all rights reserved)",
+      note: ["This documentary was one of several extremely necessary accounts of the Palestinian genocide and Israel's tactics. A must watch to understand the future of governmental surveillance and violence"]
+    }
+    // Add the remaining two films here, in rank order.
   ],
   songs: [
     {
