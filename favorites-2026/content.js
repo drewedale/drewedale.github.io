@@ -60,8 +60,13 @@ window.yearInRotation = {
       artist: "Lewis James, DanDansK, Fracture",
       link: "https://open.spotify.com/track/6rD300k4zL00QKP3kz9bO9?si=a223f17197814366",
       note: ["Kinda a curveball, the slowed mix of this DnB song is extremely meditative. It's almost anti-catchy, but wraps around to being very replayable just by the sonic texture alone."]
+    },
+    {
+      title: "Ease Your Mind",
+      artist: "A Riley",
+      link: "https://open.spotify.com/track/4SnCPSXBzfcLIdbyun9A6U?si=08d5f76218bc4411",
+      note: ["Another groover, but more uptempo. Bringing the classic deep house vibes to 2026, gotta love it."]
     }
-    // Add the remaining song here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
