@@ -30,8 +30,14 @@ window.yearInRotation = {
       artist: "Frost Children",
       link: "https://open.spotify.com/track/0w1z41tugZvJHNLUWUjXkD?si=bb827963ea5c49e8",
       note: ["Satellites continues the pop innovation by smashing catchy melodies and hardcore drums. The pre-chorus is especially earwormy."]
+    },
+    {
+      title: "Touché",
+      artist: "FLO",
+      link: "https://open.spotify.com/track/0LvHbvbp2jBPNvx1KqNNZi?si=a230a48afb124116",
+      note: ["Touché brings the catchiness just as much, but on a more neo-RnB slant. I really like the run where she says \"I'm (the)shit)\", just sounds funny."]
     }
-    // Add the remaining six songs here, in rank order.
+    // Add the remaining five songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
