@@ -88,10 +88,10 @@ window.yearInRotation = {
       note: ["Kinda a curveball, the slowed mix of this DnB song is extremely meditative. It's almost anti-catchy, but wraps around to being very replayable just by the sonic texture alone."]
     },
     {
-      title: "Ease Your Mind",
-      artist: "A Riley",
-      link: "https://open.spotify.com/track/4SnCPSXBzfcLIdbyun9A6U?si=08d5f76218bc4411",
-      note: ["Another groover, but more uptempo. Bringing the classic deep house vibes to 2026, gotta love it."]
+      title: "The Word",
+      artist: "Able Baker",
+      link: "https://open.spotify.com/track/7i8WGznksoQl9q3R90n4bK?si=ea1d4380d40942a3",
+      note: ["To round it out, just a well-written and produced garage rock song. It's amazing how artists are able to keep these tunes sounding fresh and relevant in the big '26."]
     }
   ],
   books: [
