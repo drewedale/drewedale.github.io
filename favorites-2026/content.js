@@ -42,8 +42,14 @@ window.yearInRotation = {
       artist: "Chrome Sparks",
       link: "https://open.spotify.com/track/58DJZ5YpE6lsgP3zL4eCQt?si=9ac9a597316b46a4",
       note: ["Orchestron.160 brings an insistent pressure that finally explodes with the acid lead in the final third of the song. Somehow both soft and hard."]
+    },
+    {
+      title: "I’d Rather Be Alone",
+      artist: "Tinashe",
+      link: "https://open.spotify.com/track/0x8cODaGoDQk7pPFxWbGq2?si=462db7f2a2dc455d",
+      note: ["Ok last pop song I promise. But yes, as everyone is saying this year, Tinashe totally reinvented her sound while bringing, you guessed it, even more innovation to her music. The Jersey bed creaks kinda crack me up too."]
     }
-    // Add the remaining four songs here, in rank order.
+    // Add the remaining three songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
