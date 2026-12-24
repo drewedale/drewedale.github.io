@@ -18,8 +18,14 @@ window.yearInRotation = {
       artist: "Caterina Barbieri & Bendik Giske",
       link: "https://open.spotify.com/track/58W1IX7zB0kPLhPy6iyzLn?si=37282dec22844f1f",
       note: ["Coming from my favorite album (or EP) of the year, Alignment, Orbits is a sonic journey that is both familiarly repetitious and constantly morphing, changing, and surprising. Caterina Barbieri's synth programming blends perfectly with Bendik Giske's saxophone, making for a truly entrancing experience."]
+    },
+    {
+      title: "Mask On",
+      artist: "Mr JazziQ, A.W.O & Freddy K",
+      link: "https://open.spotify.com/track/2ypX3nDPSosb8MIDtLbe6Q?si=c6ae73ade90c4997",
+      note: ["Mask On brings all the amapiano grooves and more. I especially love the log drums in the drop."]
     }
-    // Add the remaining eight songs here, in rank order.
+    // Add the remaining seven songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
