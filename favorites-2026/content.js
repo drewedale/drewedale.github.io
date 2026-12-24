@@ -24,8 +24,14 @@ window.yearInRotation = {
       artist: "Mr JazziQ, A.W.O & Freddy K",
       link: "https://open.spotify.com/track/2ypX3nDPSosb8MIDtLbe6Q?si=c6ae73ade90c4997",
       note: ["Mask On brings all the amapiano grooves and more. I especially love the log drums in the drop."]
+    },
+    {
+      title: "Satellites",
+      artist: "Frost Children",
+      link: "https://open.spotify.com/track/0w1z41tugZvJHNLUWUjXkD?si=bb827963ea5c49e8",
+      note: ["Satellites continues the pop innovation by smashing catchy melodies and hardcore drums. The pre-chorus is especially earwormy."]
     }
-    // Add the remaining seven songs here, in rank order.
+    // Add the remaining six songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
