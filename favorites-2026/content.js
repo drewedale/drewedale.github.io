@@ -21,8 +21,16 @@ window.yearInRotation = {
       imageAlt: "Official Club Kid poster showing a parent and child amid colorful club lights",
       imageCredit: "Official theatrical poster via A24 (© 2026 A24 Films LLC, all rights reserved)",
       note: ["A sweet look at queer parenthood set in a (for me) extremely relatable environment. It follows a lot of typical father-child parent beats, but the twist is unique and well-executed."]
+    },
+    {
+      title: "You Can See Everything",
+      director: "Nathan Fielder & Lance Oppenheim",
+      year: "2026",
+      image: "https://vvsfilms.com/wp-content/uploads/2026/09/vvs-you-can-see-everything-2025x3000-ca-payoff-v41.jpg",
+      imageAlt: "Official You Can See Everything poster featuring a close-up eye and face with the title in white",
+      imageCredit: "Official distributor poster via VVS Films (© 2026 VVS Films, all rights reserved)",
+      note: ["A masterclass in meta-narrative, this 'documentary' is changing the genre completely. Both funny and entertainingly dramatic, it definitely deserves all the praise and hype."]
     }
-    // Add the remaining film here, in rank order.
   ],
   songs: [
     {
