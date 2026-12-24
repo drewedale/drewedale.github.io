@@ -36,8 +36,14 @@ window.yearInRotation = {
       artist: "FLO",
       link: "https://open.spotify.com/track/0LvHbvbp2jBPNvx1KqNNZi?si=a230a48afb124116",
       note: ["Touché brings the catchiness just as much, but on a more neo-RnB slant. I really like the run where she says \"I'm (the)shit)\", just sounds funny."]
+    },
+    {
+      title: "Orchestron.160",
+      artist: "Chrome Sparks",
+      link: "https://open.spotify.com/track/58DJZ5YpE6lsgP3zL4eCQt?si=9ac9a597316b46a4",
+      note: ["Orchestron.160 brings an insistent pressure that finally explodes with the acid lead in the final third of the song. Somehow both soft and hard."]
     }
-    // Add the remaining five songs here, in rank order.
+    // Add the remaining four songs here, in rank order.
   ],
   books: [
     // { title: "", author: "", year: "", note: ["Optional note."] }
